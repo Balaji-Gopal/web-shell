@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_4913" data-name="Rectangle 4913" width="20" height="20" transform="translate(221 91)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="path852" d="M0-20H20V0H0Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_840" data-name="Mask Group 840" transform="translate(-221 -91)" clip-path="url(#clip-path)">
+    <g id="g846" transform="translate(221 111)">
+      <g id="g848">
+        <g id="g850" clip-path="url(#clip-path-2)">
+          <g id="g856" transform="translate(15.99 -5.18)">
+            <path id="path858" d="M0,0A4.611,4.611,0,0,1,3.228,4.4H-5.99A4.611,4.611,0,0,1-2.762,0" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g860" transform="translate(17.058 -7.202)">
+            <path id="path862" d="M0,0A2.449,2.449,0,0,1-2.449,2.449,2.449,2.449,0,0,1-4.9,0,2.449,2.449,0,0,1-2.449-2.449,2.449,2.449,0,0,1,0,0Z" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g864" transform="translate(6.771 -14.748)">
+            <path id="path866" d="M0,0A4.611,4.611,0,0,1,3.229,4.4H-5.99A4.611,4.611,0,0,1-2.762,0" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g868" transform="translate(7.839 -16.77)">
+            <path id="path870" d="M0,0A2.449,2.449,0,0,1-2.449,2.449,2.449,2.449,0,0,1-4.9,0,2.449,2.449,0,0,1-2.449-2.449,2.449,2.449,0,0,1,0,0Z" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g872" transform="translate(7.656 -3.75)">
+            <path id="path874" d="M0,0H-6.875V-3.906" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g876" transform="translate(5.557 -1.651)">
+            <path id="path878" d="M0,0,2.1-2.1,0-4.2" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g880" transform="translate(12.344 -17.12)">
+            <path id="path882" d="M0,0H6.875V3.906" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+          <g id="g884" transform="translate(14.443 -19.219)">
+            <path id="path886" d="M0,0-2.1,2.1,0,4.2" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

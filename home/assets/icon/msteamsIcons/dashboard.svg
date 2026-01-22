@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_853" data-name="Rectangle 853" width="20" height="20" transform="translate(21 228)" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_56" data-name="Mask Group 56" transform="translate(-21 -228)" clip-path="url(#clip-path)">
+    <g id="dashboard_2_" data-name="dashboard (2)" transform="translate(21 228)">
+      <path id="Path_959" data-name="Path 959" d="M15.247,18.593H4.761a3.956,3.956,0,0,1-3.411-1.986A10.189,10.189,0,0,1,6.91,1.893,10.112,10.112,0,0,1,18.519,16.827,3.825,3.825,0,0,1,15.247,18.593ZM10,2.969A8.584,8.584,0,0,0,2.7,15.827a2.389,2.389,0,0,0,2.058,1.2H15.247a2.255,2.255,0,0,0,1.939-1.018,8.521,8.521,0,0,0,1.153-5.761A8.457,8.457,0,0,0,11,3.026,8.967,8.967,0,0,0,10,2.969Z"/>
+      <path id="Path_960" data-name="Path 960" d="M16.093,12.344a.781.781,0,0,1-.781-.781,5.314,5.314,0,1,0-10.624,0,.781.781,0,1,1-1.562,0,6.876,6.876,0,1,1,13.749,0A.781.781,0,0,1,16.093,12.344Z"/>
+      <path id="Path_961" data-name="Path 961" d="M9.323,12.734l2.189-3.791a.781.781,0,0,1,1.353.781l-2.189,3.791A.781.781,0,0,1,9.323,12.734Z"/>
+    </g>
+  </g>
+</svg>

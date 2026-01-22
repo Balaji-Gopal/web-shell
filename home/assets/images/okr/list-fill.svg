@@ -1,0 +1,14 @@
+<svg id="Component_60_1" data-name="Component 60 – 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1182" data-name="Rectangle 1182" width="24" height="24" transform="translate(2169 4539)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_142" data-name="Mask Group 142" transform="translate(-2169 -4539)" clip-path="url(#clip-path)">
+    <g id="list_1_" data-name="list (1)" transform="translate(2171 4542)">
+      <path id="Path_1531" data-name="Path 1531" d="M1.848,10.067H18.237a2.055,2.055,0,0,0,1.848-2.209,2.056,2.056,0,0,0-1.848-2.21H1.848A2.056,2.056,0,0,0,0,7.859,2.055,2.055,0,0,0,1.848,10.067Z" transform="translate(0 -5.648)"/>
+      <path id="Path_1532" data-name="Path 1532" d="M18.237,18.357H1.848A2.056,2.056,0,0,0,0,20.568a2.055,2.055,0,0,0,1.848,2.209H18.237a2.055,2.055,0,0,0,1.848-2.209A2.056,2.056,0,0,0,18.237,18.357Z" transform="translate(0 -11.579)"/>
+      <path id="Path_1533" data-name="Path 1533" d="M18.237,31.066H1.848a2.245,2.245,0,0,0,0,4.419H18.237a2.245,2.245,0,0,0,0-4.419Z" transform="translate(0 -17.51)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="698" height="352" viewBox="0 0 698 352">
+  <defs>
+    <clipPath id="clip-Artboard_1">
+      <rect width="698" height="352"/>
+    </clipPath>
+  </defs>
+  <g id="Artboard_1" data-name="Artboard – 1" clip-path="url(#clip-Artboard_1)">
+    <g id="Group_2" data-name="Group 2" transform="translate(4 -64.013)">
+      <g id="Group_1" data-name="Group 1" transform="translate(208 64.013)">
+        <path id="Path_1" data-name="Path 1" d="M474.937,229.325l-143.471-160a15.927,15.927,0,0,0-11.86-5.312H223.959A15.994,15.994,0,0,0,212.1,90.7L345.973,240.013,212.1,389.293a16.022,16.022,0,0,0,11.86,26.72h95.647a16.13,16.13,0,0,0,11.86-5.28l143.471-160A16.055,16.055,0,0,0,474.937,229.325Z" transform="translate(-208 -64.013)"/>
+      </g>
+    </g>
+    <g id="Group_5" data-name="Group 5" transform="translate(215 -64.013)">
+      <g id="Group_1-2" data-name="Group 1" transform="translate(208 64.013)">
+        <path id="Path_1-2" data-name="Path 1" d="M478.877,229.325l-145.588-160a16.269,16.269,0,0,0-12.035-5.312H224.195a16.239,16.239,0,0,0-14.785,9.472,15.882,15.882,0,0,0,2.75,17.216l135.85,149.312-135.85,149.28a15.84,15.84,0,0,0-2.75,17.216,16.215,16.215,0,0,0,14.785,9.5h97.059a16.477,16.477,0,0,0,12.035-5.28l145.588-160A15.881,15.881,0,0,0,478.877,229.325Z" transform="translate(-208 -64.013)"/>
+      </g>
+    </g>
+    <g id="Group_4" data-name="Group 4" transform="translate(0 -64.013)">
+      <g id="Group_3" data-name="Group 3">
+        <path id="Path_2" data-name="Path 2" d="M267.922,229.325l-144-160a16.012,16.012,0,0,0-11.9-5.312h-96A15.988,15.988,0,0,0,4.114,90.7L138.482,240.013,4.114,389.293a16.015,16.015,0,0,0,11.9,26.72h96a16.216,16.216,0,0,0,11.9-5.28l144-160A16.011,16.011,0,0,0,267.922,229.325Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

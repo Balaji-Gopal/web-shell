@@ -1,0 +1,382 @@
+[
+    {
+        "Currency_Code": "AFN",
+        "Currency": "Afghani"
+    },
+    {
+        "Currency_Code": "ALL",
+        "Currency": "Lek"
+    },
+    {
+        "Currency_Code": "DZD",
+        "Currency": "Algerian Dinar"
+    },
+    {
+        "Currency_Code": "ARS",
+        "Currency": "Argentine Peso"
+    },
+    {
+        "Currency_Code": "AMD",
+        "Currency": "Armenian Dram"
+    },
+    {
+        "Currency_Code": "AUD",
+        "Currency": "Australian Dollar"
+    },
+    {
+        "Currency_Code": "AZN",
+        "Currency": "Azerbaijan Manat"
+    },
+    {
+        "Currency_Code": "BHD",
+        "Currency": "Bahraini Dinar"
+    },
+    {
+        "Currency_Code": "BYN",
+        "Currency": "Belarusian Ruble"
+    },
+    {
+        "Currency_Code": "BZD",
+        "Currency": "Belize Dollar"
+    },
+    {
+        "Currency_Code": "BOB",
+        "Currency": "Boliviano"
+    },
+    {
+        "Currency_Code": "BOV",
+        "Currency": "Mvdol"
+    },
+    {
+        "Currency_Code": "BND",
+        "Currency": "Brunei Dollar"
+    },
+    {
+        "Currency_Code": "BGN",
+        "Currency": "Bulgarian Lev"
+    },
+    {
+        "Currency_Code": "CAD",
+        "Currency": "Canadian Dollar"
+    },
+    {
+        "Currency_Code": "CLP",
+        "Currency": "Chilean Peso"
+    },
+    {
+        "Currency_Code": "CLF",
+        "Currency": "Unidad de Fomento"
+    },
+    {
+        "Currency_Code": "CNY",
+        "Currency": "Yuan Renminbi"
+    },
+    {
+        "Currency_Code": "COP",
+        "Currency": "Colombian Peso"
+    },
+    {
+        "Currency_Code": "COU",
+        "Currency": "Unidad de Valor Real"
+    },
+    {
+        "Currency_Code": "CRC",
+        "Currency": "Costa Rican Colon"
+    },
+    {
+        "Currency_Code": "HRK",
+        "Currency": "Kuna"
+    },
+    {
+        "Currency_Code": "CZK",
+        "Currency": "Czech Koruna"
+    },
+    {
+        "Currency_Code": "DKK",
+        "Currency": "Danish Krone"
+    },
+    {
+        "Currency_Code": "XCD",
+        "Currency": "East Caribbean Dollar"
+    },
+    {
+        "Currency_Code": "DOP",
+        "Currency": "Dominican Peso"
+    },
+    {
+        "Currency_Code": "USD",
+        "Currency": "US Dollar"
+    },
+    {
+        "Currency_Code": "EGP",
+        "Currency": "Egyptian Pound"
+    },
+    {
+        "Currency_Code": "SVC",
+        "Currency": "El Salvador Colon"
+    },
+    {
+        "Currency_Code": "EUR",
+        "Currency": "Euro"
+    },
+    {
+        "Currency_Code": "XPF",
+        "Currency": "CFP Franc"
+    },
+    {
+        "Currency_Code": "GEL",
+        "Currency": "CFA Franc BEAC"
+    },
+    {
+        "Currency_Code": "GTQ",
+        "Currency": "Quetzal"
+    },
+    {
+        "Currency_Code": "HNL",
+        "Currency": "Lempira"
+    },
+    {
+        "Currency_Code": "HKD",
+        "Currency": "Hong Kong Dollar"
+    },
+    {
+        "Currency_Code": "HUF",
+        "Currency": "Forint"
+    },
+    {
+        "Currency_Code": "ISK",
+        "Currency": "Iceland Krona"
+    },
+    {
+        "Currency_Code": "INR",
+        "Currency": "Indian Rupee"
+    },
+    {
+        "Currency_Code": "IDR",
+        "Currency": "Rupiah"
+    },
+    {
+        "Currency_Code": "IRR",
+        "Currency": "Iranian Rial"
+    },
+    {
+        "Currency_Code": "IQD",
+        "Currency": "Iraqi Dinar"
+    },
+    {
+        "Currency_Code": "ILS",
+        "Currency": "ISRAEL"
+    },
+    {
+        "Currency_Code": "JMD",
+        "Currency": "Jamaican Dollar"
+    },
+    {
+        "Currency_Code": "JPY",
+        "Currency": "Yen"
+    },
+    {
+        "Currency_Code": "JOD",
+        "Currency": "Jordanian Dinar"
+    },
+    {
+        "Currency_Code": "KZT",
+        "Currency": "Tenge"
+    },
+    {
+        "Currency_Code": "KES",
+        "Currency": "Kenyan Shilling"
+    },
+    {
+        "Currency_Code": "KWD",
+        "Currency": "Kuwaiti Dinar"
+    },
+    {
+        "Currency_Code": "KGS",
+        "Currency": "Som"
+    },
+    {
+        "Currency_Code": "LBP",
+        "Currency": "Lebanese Pound"
+    },
+    {
+        "Currency_Code": "MOP",
+        "Currency": "Pataca"
+    },
+    {
+        "Currency_Code": "MKD",
+        "Currency": "Denar"
+    },
+    {
+        "Currency_Code": "MYR",
+        "Currency": "Malaysian Ringgit"
+    },
+    {
+        "Currency_Code": "MXN",
+        "Currency": "Mexican Peso"
+    },
+    {
+        "Currency_Code": "MXV",
+        "Currency": "Mexican Unidad de Inversion (UDI)"
+    },
+    {
+        "Currency_Code": "MNT",
+        "Currency": "Tugrik"
+    },
+    {
+        "Currency_Code": "MAD",
+        "Currency": "Moroccan Dirham"
+    },
+    {
+        "Currency_Code": "NZD",
+        "Currency": "New Zealand Dollar"
+    },
+    {
+        "Currency_Code": "NIO",
+        "Currency": "Cordoba Oro"
+    },
+    {
+        "Currency_Code": "NOK",
+        "Currency": "Norwegian Krone"
+    },
+    {
+        "Currency_Code": "OMR",
+        "Currency": "Rial Omani"
+    },
+    {
+        "Currency_Code": "PKR",
+        "Currency": "Pakistan Rupee"
+    },
+    {
+        "Currency_Code": "PAB",
+        "Currency": "Balboa"
+    },
+    {
+        "Currency_Code": "PYG",
+        "Currency": "Guarani"
+    },
+    {
+        "Currency_Code": "PEN",
+        "Currency": "Sol"
+    },
+    {
+        "Currency_Code": "PHP",
+        "Currency": "Philippine Piso"
+    },
+    {
+        "Currency_Code": "PLN",
+        "Currency": "Zloty"
+    },
+    {
+        "Currency_Code": "USD",
+        "Currency": "US Dollar"
+    },
+    {
+        "Currency_Code": "QAR",
+        "Currency": "Qatari Rial"
+    },
+    {
+        "Currency_Code": "RON",
+        "Currency": "Romanian Leu"
+    },
+    {
+        "Currency_Code": "RUB",
+        "Currency": "Russian Ruble"
+    },
+    {
+        "Currency_Code": "SAR",
+        "Currency": "Saudi Riyal"
+    },
+    {
+        "Currency_Code": "RSD",
+        "Currency": "Serbian Dinar"
+    },
+    {
+        "Currency_Code": "SGD",
+        "Currency": "Singapore Dollar"
+    },
+    {
+        "Currency_Code": "ZAR",
+        "Currency": "Rand"
+    },
+    {
+        "Currency_Code": "SEK",
+        "Currency": "Swedish Krona"
+    },
+    {
+        "Currency_Code": "CHF",
+        "Currency": "Swiss Franc"
+    },
+    {
+        "Currency_Code": "CHE",
+        "Currency": "WIR Euro"
+    },
+    {
+        "Currency_Code": "CHW",
+        "Currency": "WIR Franc"
+    },
+    {
+        "Currency_Code": "SYP",
+        "Currency": "Syrian Pound"
+    },
+    {
+        "Currency_Code": "TWD",
+        "Currency": "New Taiwan Dollar"
+    },
+    {
+        "Currency_Code": "THB",
+        "Currency": "Baht"
+    },
+    {
+        "Currency_Code": "TND",
+        "Currency": "Tunisian Dinar"
+    },
+    {
+        "Currency_Code": "TRY",
+        "Currency": "Turkish Lira"
+    },
+    {
+        "Currency_Code": "UAH",
+        "Currency": "Hryvnia"
+    },
+    {
+        "Currency_Code": "AED",
+        "Currency": "UAE Dirham"
+    },
+    {
+        "Currency_Code": "GBP",
+        "Currency": "Pound Sterling"
+    },
+    {
+        "Currency_Code": "USN",
+        "Currency": "US Dollar (Next day)"
+    },
+    {
+        "Currency_Code": "UYU",
+        "Currency": "Peso Uruguayo"
+    },
+    {
+        "Currency_Code": "UYI",
+        "Currency": "Uruguay Peso en Unidades Indexadas (URUIURUI)"
+    },
+    {
+        "Currency_Code": "UZS",
+        "Currency": "Uzbekistan Sum"
+    },
+    {
+        "Currency_Code": "VEF",
+        "Currency": "Bolivar"
+    },
+    {
+        "Currency_Code": "VND",
+        "Currency": "Dong"
+    },
+    {
+        "Currency_Code": "YER",
+        "Currency": "Yemeni Rial"
+    },
+    {
+        "Currency_Code": "ZWL",
+        "Currency": "Zimbabwe Dollar"
+    }
+]

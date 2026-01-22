@@ -1,0 +1,26 @@
+<svg id="Component_65_1" data-name="Component 65 – 1" xmlns="http://www.w3.org/2000/svg" width="609" height="200" viewBox="0 0 609 200">
+  <rect id="Rectangle_1317" data-name="Rectangle 1317" width="406" height="16" rx="8" transform="translate(144 2)" fill="#eaeaea" opacity="0.5"/>
+  <rect id="Rectangle_1318" data-name="Rectangle 1318" width="406" height="16" rx="8" transform="translate(144 38)" fill="#eaeaea" opacity="0.5"/>
+  <rect id="Rectangle_1319" data-name="Rectangle 1319" width="406" height="16" rx="8" transform="translate(144 74)" fill="#eaeaea" opacity="0.5"/>
+  <rect id="Rectangle_1320" data-name="Rectangle 1320" width="406" height="16" rx="8" transform="translate(144 110)" fill="#eaeaea" opacity="0.5"/>
+  <rect id="Rectangle_1322" data-name="Rectangle 1322" width="328" height="18" rx="9" transform="translate(144 2)" fill="#ff7676"/>
+  <rect id="Rectangle_1323" data-name="Rectangle 1323" width="118" height="16" rx="8" transform="translate(144 38)" fill="#f8ca8d"/>
+  <rect id="Rectangle_1324" data-name="Rectangle 1324" width="375" height="16" rx="8" transform="translate(144 74)" fill="#aed69d"/>
+  <rect id="Rectangle_1325" data-name="Rectangle 1325" width="238" height="16" rx="8" transform="translate(144 110)" fill="#95d7fd"/>
+  <text id="QA" transform="translate(0 160)" font-size="16" font-family="Inter-Medium, Inter" font-weight="500"><tspan x="0" y="0">QA</tspan></text>
+  <text id="Dev_Ops" data-name="Dev Ops" transform="translate(0 196)" font-size="16" font-family="Inter-Medium, Inter" font-weight="500"><tspan x="0" y="0">Dev Ops</tspan></text>
+  <rect id="Rectangle_1326" data-name="Rectangle 1326" width="406" height="16" rx="8" transform="translate(144 146)" fill="#eaeaea" opacity="0.5"/>
+  <rect id="Rectangle_1327" data-name="Rectangle 1327" width="406" height="16" rx="8" transform="translate(144 182)" fill="#eaeaea" opacity="0.5"/>
+  <rect id="Rectangle_1328" data-name="Rectangle 1328" width="201" height="16" rx="8" transform="translate(144 146)" fill="#f4bfbf"/>
+  <rect id="Rectangle_1329" data-name="Rectangle 1329" width="328" height="16" rx="8" transform="translate(144 182)" fill="#9ed2c6"/>
+  <text id="_75_" data-name="75%" transform="translate(574 16)" font-size="16" font-family="Inter-SemiBold, Inter" font-weight="600"><tspan x="0" y="0">75%</tspan></text>
+  <text id="_30_" data-name="30%" transform="translate(574 52)" font-size="16" font-family="Inter-SemiBold, Inter" font-weight="600"><tspan x="0" y="0">30%</tspan></text>
+  <text id="_90_" data-name="90%" transform="translate(574 88)" font-size="16" font-family="Inter-SemiBold, Inter" font-weight="600"><tspan x="0" y="0">90%</tspan></text>
+  <text id="_50_" data-name="50%" transform="translate(574 124)" font-size="16" font-family="Inter-SemiBold, Inter" font-weight="600"><tspan x="0" y="0">50%</tspan></text>
+  <text id="_60_" data-name="60%" transform="translate(574 160)" font-size="16" font-family="Inter-SemiBold, Inter" font-weight="600"><tspan x="0" y="0">60%</tspan></text>
+  <text id="_80_" data-name="80%" transform="translate(574 196)" font-size="16" font-family="Inter-SemiBold, Inter" font-weight="600"><tspan x="0" y="0">80%</tspan></text>
+  <text id="Sales" transform="translate(0 16)" font-size="16" font-family="Inter-Medium, Inter" font-weight="500"><tspan x="0" y="0">Sales</tspan></text>
+  <text id="Engineering" transform="translate(0 52)" font-size="16" font-family="Inter-Medium, Inter" font-weight="500"><tspan x="0" y="0">Engineering</tspan></text>
+  <text id="Design" transform="translate(0 88)" font-size="16" font-family="Inter-Medium, Inter" font-weight="500"><tspan x="0" y="0">Design</tspan></text>
+  <text id="Product" transform="translate(0 124)" font-size="16" font-family="Inter-Medium, Inter" font-weight="500"><tspan x="0" y="0">Product</tspan></text>
+</svg>

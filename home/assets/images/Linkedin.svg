@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_7861" data-name="Rectangle 7861" width="20" height="20" transform="translate(237 644)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_1097" data-name="Mask Group 1097" transform="translate(-237 -644)" clip-path="url(#clip-path)">
+    <g id="linkedin_1_" data-name="linkedin (1)" transform="translate(237 644)">
+      <circle id="Ellipse_22" data-name="Ellipse 22" cx="10" cy="10" r="10" transform="translate(0 0)" fill="#007ab9"/>
+      <g id="Group_10979" data-name="Group 10979">
+        <path id="Path_10036" data-name="Path 10036" d="M15.975,10.8v4.123h-2.39V11.081c0-.966-.345-1.625-1.211-1.625a1.307,1.307,0,0,0-1.226.874,1.636,1.636,0,0,0-.079.583v4.015H8.678s.032-6.515,0-7.189h2.391V8.757c0,.008-.012.016-.016.024h.016V8.757a2.373,2.373,0,0,1,2.154-1.188c1.573,0,2.752,1.027,2.752,3.235Zm-9.8-6.532a1.246,1.246,0,1,0-.031,2.484h.016a1.246,1.246,0,1,0,.016-2.484ZM4.967,14.927h2.39V7.738H4.967Z" fill="#f1f2f2"/>
+      </g>
+    </g>
+  </g>
+</svg>

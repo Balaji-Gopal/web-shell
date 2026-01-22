@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_4908" data-name="Rectangle 4908" width="20" height="20" transform="translate(221 150)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="path2202" d="M0-20H20V0H0Z"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_838" data-name="Mask Group 838" transform="translate(-221 -150)" clip-path="url(#clip-path)">
+    <g id="user_11_" data-name="user (11)" transform="translate(221 150)">
+      <g id="g2196" transform="translate(0 20)">
+        <g id="g2198">
+          <g id="g2200" clip-path="url(#clip-path-2)">
+            <g id="g2206" transform="translate(7.07 -9.648)">
+              <path id="path2208" d="M0,0A2.93,2.93,0,0,1,5.859,0,2.93,2.93,0,0,1,2.93,2.93,2.93,2.93,0,0,1,0,0Z" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2210" transform="translate(15.847 -1.77)">
+              <path id="path2212" d="M0,0A.848.848,0,0,1-.835.989H-10.859A.848.848,0,0,1-11.695,0,5.931,5.931,0,0,1-5.847-4.94,5.914,5.914,0,0,1-1.453-2.992" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2214" transform="translate(7.813 -19.219)">
+              <path id="path2216" d="M0,1.728-1.442.3A1.031,1.031,0,0,0-2.894.3L-4.336,1.728" transform="translate(4.336 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2218" transform="translate(10 -18.936)">
+              <path id="path2220" d="M0-3.4V0" transform="translate(0 3.398)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2230" transform="translate(1.68 -16.289)">
+              <path id="path2232" d="M-3.16,3.16V1.031A1.031,1.031,0,0,1-2.129,0H0" transform="translate(3.16 0)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2234" transform="translate(2.266 -15.781)">
+              <path id="path2236" d="M-2.652-2.652,0,0" transform="translate(2.652 2.652)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2222" transform="translate(15.356 -16.367)">
+              <path id="path2224" d="M-3.16-3.16h2.129A1.031,1.031,0,0,1,0-2.129V0" transform="translate(3.16 3.16)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+            <g id="g2226" transform="translate(15.278 -15.82)">
+              <path id="path2228" d="M2.652-2.652,0,0" transform="translate(0 2.652)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

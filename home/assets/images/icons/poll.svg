@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="501" height="501" viewBox="0 0 501 501">
+  <g id="poll" transform="translate(-840 -190)">
+    <circle id="Ellipse_1" data-name="Ellipse 1" cx="250.5" cy="250.5" r="250.5" transform="translate(840 190)" fill="#fff"/>
+    <g id="Group_1" data-name="Group 1" transform="translate(948.684 292.773)">
+      <rect id="Rectangle_2" data-name="Rectangle 2" width="60" height="161" transform="translate(0.316 123.228)" fill="#fbba4e"/>
+      <rect id="Rectangle_3" data-name="Rectangle 3" width="60" height="246" transform="translate(74.316 38.228)" fill="#81aef9"/>
+      <rect id="Rectangle_4" data-name="Rectangle 4" width="60" height="208" transform="translate(149.316 76.228)" fill="#52f16b"/>
+      <rect id="Rectangle_5" data-name="Rectangle 5" width="60" height="284" transform="translate(224.316 0.228)" fill="#f88391"/>
+    </g>
+    <path id="Path_1" data-name="Path 1" d="M183.688,172.3a30.117,30.117,0,0,0-12.5-5.771l-22.243-4.463a5.017,5.017,0,0,1-4.017-4.97V152a60.946,60.946,0,0,0,4.189-7.465c1.1-2.16,2.749-5.416,3.57-6.258,4.5-4.524,8.855-9.605,10.2-16.157,1.258-6.147.02-9.372-1.43-11.968,0-6.481-.2-14.6-1.734-20.5-.183-7.993-1.633-12.486-5.284-16.421-2.576-2.789-6.37-3.438-9.423-3.956a16.466,16.466,0,0,1-3.459-.811A35.794,35.794,0,0,0,124.434,64c-13.358.548-29.779,9.047-35.277,24.2-1.7,4.615-1.532,12.192-1.39,18.277l-.132,3.662c-1.308,2.556-2.6,5.8-1.329,11.968,1.339,6.562,5.69,11.654,10.275,16.239a44.523,44.523,0,0,1,3.56,6.228,63.038,63.038,0,0,0,4.219,7.435v5.1a5.04,5.04,0,0,1-4.037,4.97l-22.263,4.463A30.183,30.183,0,0,0,65.606,172.3a5.083,5.083,0,0,0-.6,7.384,80.75,80.75,0,0,0,119.279,0,5.081,5.081,0,0,0-.6-7.384Z" transform="translate(885.396 371.001)" fill="#455a64"/>
+  </g>
+</svg>

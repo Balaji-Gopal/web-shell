@@ -1,0 +1,638 @@
+[
+    {
+        "Currency_Code": "AFN",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Afghani",
+        "Entity": "AFGHANISTAN"
+    },
+    {
+        "Currency_Code": "ALL",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Lek",
+        "Entity": "ALBANIA"
+    },
+    {
+        "Currency_Code": "DZD",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Algerian Dinar",
+        "Entity": "ALGERIA"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "ANDORRA"
+    },
+    {
+        "Currency_Code": "ARS",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Argentine Peso",
+        "Entity": "ARGENTINA"
+    },
+    {
+        "Currency_Code": "AMD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Armenian Dram",
+        "Entity": "ARMENIA"
+    },
+    {
+        "Currency_Code": "AUD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Australian Dollar",
+        "Entity": "AUSTRALIA"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "AUSTRIA"
+    },
+    {
+        "Currency_Code": "AZN",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Azerbaijan Manat",
+        "Entity": "AZERBAIJAN"
+    },
+    {
+        "Currency_Code": "BHD",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Bahraini Dinar",
+        "Entity": "BAHRAIN"
+    },
+    {
+        "Currency_Code": "BYN",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Belarusian Ruble",
+        "Entity": "BELARUS"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "BELGIUM"
+    },
+    {
+        "Currency_Code": "BZD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Belize Dollar",
+        "Entity": "BELIZE"
+    },
+    {
+        "Currency_Code": "BOV",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Mvdol",
+        "Entity": "BOLIVIA (PLURINATIONAL STATE OF)"
+    },
+    {
+        "Currency_Code": "BND",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Brunei Dollar",
+        "Entity": "BRUNEI DARUSSALAM"
+    },
+    {
+        "Currency_Code": "BGN",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Bulgarian Lev",
+        "Entity": "BULGARIA"
+    },
+    {
+        "Currency_Code": "CAD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Canadian Dollar",
+        "Entity": "CANADA"
+    },
+    {
+        "Currency_Code": "CLP",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Chilean Peso",
+        "Entity": "CHILE"
+    },
+    {
+        "Currency_Code": "CNY",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Yuan Renminbi",
+        "Entity": "CHINA"
+    },
+    {
+        "Currency_Code": "COP",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Colombian Peso",
+        "Entity": "COLOMBIA"
+    },
+    {
+        "Currency_Code": "CRC",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Costa Rican Colon",
+        "Entity": "COSTA RICA"
+    },
+    {
+        "Currency_Code": "HRK",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Kuna",
+        "Entity": "CROATIA"
+    },
+    {
+        "Currency_Code": "CZK",
+        "WeekStartDay": "Monday",
+        "Currency": "Czech Koruna",
+        "Entity": "CZECHIA"
+    },
+    {
+        "Currency_Code": "DKK",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Danish Krone",
+        "Entity": "DENMARK"
+    },
+    {
+        "Currency_Code": "XCD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "East Caribbean Dollar",
+        "Entity": "DOMINICA"
+    },
+    {
+        "Currency_Code": "DOP",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Dominican Peso",
+        "Entity": "DOMINICAN REPUBLIC (THE)"
+    },
+    {
+        "Currency_Code": "USD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "US Dollar",
+        "Entity": "ECUADOR"
+    },
+    {
+        "Currency_Code": "EGP",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Egyptian Pound",
+        "Entity": "EGYPT"
+    },
+    {
+        "Currency_Code": "SVC",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "El Salvador Colon",
+        "Entity": "EL SALVADOR"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "ESTONIA"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "FINLAND"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "FRANCE"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "FRENCH GUIANA"
+    },
+    {
+        "Currency_Code": "XPF",
+        "WeekStartDay": "MONDAY",
+        "Currency": "CFP Franc",
+        "Entity": "FRENCH POLYNESIA"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "FRENCH SOUTHERN TERRITORIES (THE)"
+    },
+    {
+        "Currency_Code": "GEL",
+        "WeekStartDay": "MONDAY",
+        "Currency": "CFA Franc BEAC",
+        "Entity": "GEORGIA"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "GERMANY"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "GREECE"
+    },
+    {
+        "Currency_Code": "GTQ",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Quetzal",
+        "Entity": "GUATEMALA"
+    },
+    {
+        "Currency_Code": "HNL",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Lempira",
+        "Entity": "HONDURAS"
+    },
+    {
+        "Currency_Code": "HKD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Hong Kong Dollar",
+        "Entity": "HONG KONG"
+    },
+    {
+        "Currency_Code": "HUF",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Forint",
+        "Entity": "HUNGARY"
+    },
+    {
+        "Currency_Code": "ISK",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Iceland Krona",
+        "Entity": "ICELAND"
+    },
+    {
+        "Currency_Code": "INR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Indian Rupee",
+        "Entity": "INDIA"
+    },
+    {
+        "Currency_Code": "IDR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Rupiah",
+        "Entity": "INDONESIA"
+    },
+    {
+        "Currency_Code": "IRR",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Iranian Rial",
+        "Entity": "IRAN (ISLAMIC REPUBLIC OF)"
+    },
+    {
+        "Currency_Code": "IQD",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Iraqi Dinar",
+        "Entity": "IRAQ"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "IRELAND"
+    },
+    {
+        "Currency_Code": "ILS",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "New Israeli Sheqel",
+        "Entity": "ISRAEL"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "ITALY"
+    },
+    {
+        "Currency_Code": "JMD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Jamaican Dollar",
+        "Entity": "JAMAICA"
+    },
+    {
+        "Currency_Code": "JPY",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Yen",
+        "Entity": "JAPAN"
+    },
+    {
+        "Currency_Code": "JOD",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Jordanian Dinar",
+        "Entity": "JORDAN"
+    },
+    {
+        "Currency_Code": "KZT",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Tenge",
+        "Entity": "KAZAKHSTAN"
+    },
+    {
+        "Currency_Code": "KES",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Kenyan Shilling",
+        "Entity": "KENYA"
+    },
+    {
+        "Currency_Code": "KWD",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Kuwaiti Dinar",
+        "Entity": "KUWAIT"
+    },
+    {
+        "Currency_Code": "KGS",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Som",
+        "Entity": "KYRGYZSTAN"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "LATVIA"
+    },
+    {
+        "Currency_Code": "LBP",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Lebanese Pound",
+        "Entity": "LEBANON"
+    },
+    {
+        "Currency_Code": "MOP",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Pataca",
+        "Entity": "MACAO"
+    },
+    {
+        "Currency_Code": "MKD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Denar",
+        "Entity": "MACEDONIA (THE FORMER YUGOSLAV REPUBLIC OF)"
+    },
+    {
+        "Currency_Code": "MYR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Malaysian Ringgit",
+        "Entity": "MALAYSIA"
+    },
+    {
+        "Currency_Code": "MXN",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Mexican Peso",
+        "Entity": "MEXICO"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "MONACO"
+    },
+    {
+        "Currency_Code": "MNT",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Tugrik",
+        "Entity": "MONGOLIA"
+    },
+    {
+        "Currency_Code": "MAD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Moroccan Dirham",
+        "Entity": "MOROCCO"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "NETHERLANDS (THE)"
+    },
+    {
+        "Currency_Code": "NZD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "New Zealand Dollar",
+        "Entity": "NEW ZEALAND"
+    },
+    {
+        "Currency_Code": "NIO",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Cordoba Oro",
+        "Entity": "NICARAGUA"
+    },
+    {
+        "Currency_Code": "NOK",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Norwegian Krone",
+        "Entity": "NORWAY"
+    },
+    {
+        "Currency_Code": "OMR",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Rial Omani",
+        "Entity": "OMAN"
+    },
+    {
+        "Currency_Code": "PKR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Pakistan Rupee",
+        "Entity": "PAKISTAN"
+    },
+    {
+        "Currency_Code": "PAB",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Balboa",
+        "Entity": "PANAMA"
+    },
+    {
+        "Currency_Code": "PYG",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Guarani",
+        "Entity": "PARAGUAY"
+    },
+    {
+        "Currency_Code": "PEN",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Sol",
+        "Entity": "PERU"
+    },
+    {
+        "Currency_Code": "PHP",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Philippine Piso",
+        "Entity": "PHILIPPINES (THE)"
+    },
+    {
+        "Currency_Code": "PLN",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Zloty",
+        "Entity": "POLAND"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "PORTUGAL"
+    },
+    {
+        "Currency_Code": "USD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "US Dollar",
+        "Entity": "PUERTO RICO"
+    },
+    {
+        "Currency_Code": "QAR",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Qatari Rial",
+        "Entity": "QATAR"
+    },
+    {
+        "Currency_Code": "RON",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Romanian Leu",
+        "Entity": "ROMANIA"
+    },
+    {
+        "Currency_Code": "RUB",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Russian Ruble",
+        "Entity": "RUSSIAN FEDERATION (THE)"
+    },
+    {
+        "Currency_Code": "SAR",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Saudi Riyal",
+        "Entity": "SAUDI ARABIA"
+    },
+    {
+        "Currency_Code": "RSD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Serbian Dinar",
+        "Entity": "SERBIA"
+    },
+    {
+        "Currency_Code": "SGD",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Singapore Dollar",
+        "Entity": "SINGAPORE"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "SLOVAKIA"
+    },
+    {
+        "Currency_Code": "ZAR",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Rand",
+        "Entity": "SOUTH AFRICA"
+    },
+    {
+        "Currency_Code": "EUR",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Euro",
+        "Entity": "SPAIN"
+    },
+    {
+        "Currency_Code": "SEK",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Swedish Krona",
+        "Entity": "SWEDEN"
+    },
+    {
+        "Currency_Code": "CHF",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Swiss Franc",
+        "Entity": "SWITZERLAND"
+    },
+    {
+        "Currency_Code": "SYP",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Syrian Pound",
+        "Entity": "SYRIAN ARAB REPUBLIC"
+    },
+    {
+        "Currency_Code": "TWD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "New Taiwan Dollar",
+        "Entity": "TAIWAN (PROVINCE OF CHINA)"
+    },
+    {
+        "Currency_Code": "THB",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Baht",
+        "Entity": "THAILAND"
+    },
+    {
+        "Currency_Code": "TND",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Tunisian Dinar",
+        "Entity": "TUNISIA"
+    },
+    {
+        "Currency_Code": "TRY",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Turkish Lira",
+        "Entity": "TURKEY"
+    },
+    {
+        "Currency_Code": "UAH",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Hryvnia",
+        "Entity": "UKRAINE"
+    },
+    {
+        "Currency_Code": "AED",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "UAE Dirham",
+        "Entity": "UNITED ARAB EMIRATES (THE)"
+    },
+    {
+        "Currency_Code": "GBP",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Pound Sterling",
+        "Entity": "UNITED KINGDOM OF GREAT BRITAIN AND NORTHERN IRELAND (THE)"
+    },
+    {
+        "Currency_Code": "USD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "US Dollar",
+        "Entity": "UNITED STATES MINOR OUTLYING ISLANDS (THE)"
+    },
+    {
+        "Currency_Code": "USD",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "US Dollar",
+        "Entity": "UNITED STATES OF AMERICA (THE)"
+    },
+    {
+        "Currency_Code": "UYU",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Peso Uruguayo",
+        "Entity": "URUGUAY"
+    },
+    {
+        "Currency_Code": "UZS",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Uzbekistan Sum",
+        "Entity": "UZBEKISTAN"
+    },
+    {
+        "Currency_Code": "VEF",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Bolivar",
+        "Entity": "VENEZUELA (BOLIVARIAN REPUBLIC OF)"
+    },
+    {
+        "Currency_Code": "VND",
+        "WeekStartDay": "MONDAY",
+        "Currency": "Dong",
+        "Entity": "VIET NAM"
+    },
+    {
+        "Currency_Code": "YER",
+        "WeekStartDay": "SATURDAY",
+        "Currency": "Yemeni Rial",
+        "Entity": "YEMEN"
+    },
+    {
+        "Currency_Code": "ZWL",
+        "WeekStartDay": "SUNDAY",
+        "Currency": "Zimbabwe Dollar",
+        "Entity": "ZIMBABWE"
+    }
+]

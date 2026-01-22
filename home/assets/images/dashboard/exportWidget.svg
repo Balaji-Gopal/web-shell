@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_528" data-name="Rectangle 528" width="16" height="16" transform="translate(1079 230)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_20" data-name="Mask Group 20" transform="translate(-1079 -230)" clip-path="url(#clip-path)">
+    <g id="Layer_24" data-name="Layer 24" transform="translate(1078.785 229.691)">
+      <path id="Path_91" data-name="Path 91" d="M15.7,7.627v4.9a1.981,1.981,0,0,1-2.042,1.906H2.769A1.981,1.981,0,0,1,.727,12.528v-4.9a.681.681,0,1,1,1.361,0v4.9a.633.633,0,0,0,.681.545H13.66a.633.633,0,0,0,.681-.545v-4.9a.681.681,0,1,1,1.361,0ZM6.574,5.47l.96-.967V10.35a.681.681,0,1,0,1.361,0V4.5l.96.967a.683.683,0,0,0,.967-.967L8.7,2.379a.681.681,0,0,0-.436-.2H8.133a.681.681,0,0,0-.368.163H7.732L5.608,4.5a.683.683,0,0,0,.967.967Z"/>
+    </g>
+  </g>
+</svg>

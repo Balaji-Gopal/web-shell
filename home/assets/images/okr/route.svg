@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="31.266" height="29.256" viewBox="0 0 31.266 29.256">
+  <g id="route" transform="translate(0.5 0.5)">
+    <g id="Group_873" data-name="Group 873" transform="translate(0 0)">
+      <g id="Group_872" data-name="Group 872">
+        <path id="Path_478" data-name="Path 478" d="M23.7,39.7a2.783,2.783,0,0,0-2.632,1.892H4.67a2.9,2.9,0,0,1,0-5.793h5.675a4.67,4.67,0,1,0,0-9.34H5.411a2.79,2.79,0,0,0-1.746-1.746V22.557H8.453a.887.887,0,0,0,.887-.887V17.887A.887.887,0,0,0,8.453,17H2.778a.887.887,0,0,0-.887.887v6.826a2.778,2.778,0,1,0,3.519,3.519h4.934a2.9,2.9,0,0,1,0,5.793H4.67a4.67,4.67,0,1,0,0,9.34h16.4A2.778,2.778,0,1,0,23.7,39.7ZM3.665,18.773h3.9v2.01h-3.9ZM2.778,28.35a1,1,0,1,1,1-1A1.006,1.006,0,0,1,2.778,28.35ZM23.7,43.483a1,1,0,1,1,1-1A1.006,1.006,0,0,1,23.7,43.483Z" transform="translate(0 -17)" fill="#3a83ff" stroke="#3a83ff" stroke-width="1"/>
+      </g>
+    </g>
+    <g id="Group_875" data-name="Group 875" transform="translate(20.926 5.675)">
+      <g id="Group_874" data-name="Group 874">
+        <path id="Path_479" data-name="Path 479" d="M356.778,113a2.778,2.778,0,1,0,2.778,2.778A2.782,2.782,0,0,0,356.778,113Zm0,3.783a1,1,0,1,1,1-1A1.006,1.006,0,0,1,356.778,116.783Z" transform="translate(-354 -113)" fill="#3a83ff" stroke="#3a83ff" stroke-width="1"/>
+      </g>
+    </g>
+    <g id="Group_877" data-name="Group 877" transform="translate(17.143 1.892)">
+      <g id="Group_876" data-name="Group 876" transform="translate(0 0)">
+        <path id="Path_480" data-name="Path 480" d="M296.562,49a6.562,6.562,0,0,0-4.219,11.587l3.429,6.727a.887.887,0,0,0,1.58,0l3.429-6.727A6.562,6.562,0,0,0,296.562,49Zm2.965,10.322a.887.887,0,0,0-.24.293l-2.724,5.344-2.724-5.344a.886.886,0,0,0-.24-.293,4.788,4.788,0,1,1,5.929,0Z" transform="translate(-290 -49)" fill="#3a83ff" stroke="#3a83ff" stroke-width="1"/>
+      </g>
+    </g>
+  </g>
+</svg>

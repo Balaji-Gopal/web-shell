@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 17 17">
+  <g id="Group_1750" data-name="Group 1750" transform="translate(-401 -4489)">
+    <g id="Ellipse_16" data-name="Ellipse 16" transform="translate(401 4489)" fill="#b81010" stroke="#b81010" stroke-width="1">
+      <circle cx="8.5" cy="8.5" r="8.5" stroke="none"/>
+      <circle cx="8.5" cy="8.5" r="8" fill="none"/>
+    </g>
+    <g id="Group_1749" data-name="Group 1749" transform="matrix(0.996, -0.087, 0.087, 0.996, 406.532, 4494.646)">
+      <line id="Line_20" data-name="Line 20" x2="6.472" y2="7.357" transform="translate(-0.484 -0.19)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.2"/>
+      <line id="Line_21" data-name="Line 21" x1="7.357" y2="6.472" transform="translate(-1.004 0.168)" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.2"/>
+    </g>
+  </g>
+</svg>

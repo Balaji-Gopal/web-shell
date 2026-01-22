@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+  <defs>
+    <clipPath id="clip-Icons_2">
+      <rect width="18" height="18"/>
+    </clipPath>
+  </defs>
+  <g id="Icons_2" data-name="Icons – 2" clip-path="url(#clip-Icons_2)">
+    <g id="Group_1726" data-name="Group 1726" transform="translate(-761.377 -99.721)">
+      <g id="Group_1685" data-name="Group 1685" transform="translate(762.406 113.578) rotate(-45)">
+        <g id="Path_14" data-name="Path 14" transform="translate(3.992 0)">
+          <path id="Path_15" data-name="Path 15" d="M.241,0H12.913a1.236,1.236,0,0,1,1.236,1.236V3.168A1.236,1.236,0,0,1,12.913,4.4H.241c-.683,0,.3-.517.3-1.2V1.247C.543.564-.442,0,.241,0Z" transform="translate(0 0)" fill="none"/>
+          <path id="Path_16" data-name="Path 16" d="M1.241.773a1.583,1.583,0,0,1,.075.474V3.2a1.555,1.555,0,0,1-.061.427H12.913a.464.464,0,0,0,.464-.464V1.236a.464.464,0,0,0-.464-.464H1.241M.241,0H12.913a1.236,1.236,0,0,1,1.236,1.236V3.168A1.236,1.236,0,0,1,12.913,4.4H.241c-.683,0,.3-.517.3-1.2V1.247C.543.564-.442,0,.241,0Z" transform="translate(0 0)"/>
+        </g>
+        <g id="Path_13" data-name="Path 13" transform="translate(0 0)">
+          <path id="Path_17" data-name="Path 17" d="M4.166,0h0A1.2,1.2,0,0,1,5.315,1.236V3.168A1.2,1.2,0,0,1,4.166,4.4h0C3.531,4.4,0,2.787,0,2.1H0C0,1.422,3.531,0,4.166,0Z" transform="translate(0 0)" fill="none"/>
+          <path id="Path_18" data-name="Path 18" d="M4.175.773A12.157,12.157,0,0,0,.992,2.119,12.581,12.581,0,0,0,4.166,3.632a.433.433,0,0,0,.377-.464V1.236A.436.436,0,0,0,4.175.773M4.166,0A1.2,1.2,0,0,1,5.315,1.236V3.168A1.2,1.2,0,0,1,4.166,4.4C3.531,4.4,0,2.787,0,2.1S3.531,0,4.166,0Z" transform="translate(0 0)"/>
+        </g>
+        <line id="Line_12" data-name="Line 12" y2="3.477" transform="translate(15.167 0.425)" fill="none" stroke="#000" stroke-width="0.8"/>
+      </g>
+    </g>
+  </g>
+</svg>

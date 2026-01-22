@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="116" viewBox="0 0 116 116">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e3f7df;
+      }
+
+      .cls-2 {
+        fill: #c8e9c2;
+      }
+
+      .cls-3 {
+        fill: none;
+        stroke: #63b456;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 4px;
+      }
+    </style>
+  </defs>
+  <g id="Group_1805" data-name="Group 1805" transform="translate(-6 -6)">
+    <circle id="Ellipse_1" data-name="Ellipse 1" class="cls-1" cx="58" cy="58" r="58" transform="translate(6 6)"/>
+    <circle id="Ellipse_2" data-name="Ellipse 2" class="cls-2" cx="48" cy="48" r="48" transform="translate(16 16)"/>
+    <path id="Vector" class="cls-3" d="M48,21.806v2.208A24,24,0,1,1,33.768,2.078" transform="translate(40 40)"/>
+    <path id="Vector-2" data-name="Vector" class="cls-3" d="M31,0,7.154,24,0,16.807" transform="translate(52 50)"/>
+  </g>
+</svg>

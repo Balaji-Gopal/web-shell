@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67.989" height="67.989" viewBox="0 0 67.989 67.989">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #6ba2fe;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Group_1805" data-name="Group 1805" transform="translate(-48.505 -52.506)">
+    <circle id="Ellipse_139" data-name="Ellipse 139" class="cls-1" cx="33.995" cy="33.995" r="33.995" transform="translate(48.505 52.506)"/>
+    <circle id="Ellipse_140" data-name="Ellipse 140" class="cls-2" cx="27.621" cy="27.621" r="27.621" transform="translate(54.879 58.879)"/>
+    <circle id="Ellipse_142" data-name="Ellipse 142" class="cls-1" cx="16.997" cy="16.997" r="16.997" transform="translate(65.503 69.502)"/>
+    <circle id="Ellipse_141" data-name="Ellipse 141" class="cls-2" cx="8.499" cy="8.499" r="8.499" transform="translate(74.001 78.002)"/>
+  </g>
+</svg>

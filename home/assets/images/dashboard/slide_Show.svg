@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <g id="Group_1118" data-name="Group 1118" transform="translate(-973 -230)">
+    <g id="Group_1116" data-name="Group 1116">
+      <path id="Path_69" data-name="Path 69" d="M14.859.533H2.208A1.676,1.676,0,0,0,.533,2.208v8.384a1.676,1.676,0,0,0,1.675,1.675H14.859a1.676,1.676,0,0,0,1.675-1.675V2.208A1.676,1.676,0,0,0,14.859.533Zm.608,10.059a.609.609,0,0,1-.608.608H2.208a.609.609,0,0,1-.608-.608V2.208A.609.609,0,0,1,2.208,1.6H14.859a.609.609,0,0,1,.608.608Z" transform="translate(972.467 229.467)"/>
+      <g id="Group_1112" data-name="Group 1112" transform="translate(-45)">
+        <path id="Path_72" data-name="Path 72" d="M9.243,5.737a.312.312,0,0,0-.482,0L6.969,7.907l-.69-.846A.312.312,0,0,0,5.8,7.053L3.43,9.765a.313.313,0,0,0,.235.518h8.669a.312.312,0,0,0,.241-.512ZM6.028,7.743l.535.655L5.522,9.658H4.354Zm.3,1.915L9,6.427l2.669,3.232Z" transform="translate(1018 229)"/>
+        <path id="Path_73" data-name="Path 73" d="M6.656,6.249A1.448,1.448,0,1,0,5.209,4.8,1.449,1.449,0,0,0,6.656,6.249Zm0-2.27a.823.823,0,1,1-.823.823A.824.824,0,0,1,6.656,3.978Z" transform="translate(1018 229)"/>
+        <path id="Path_74" data-name="Path 74" d="M13.971,6.064a.313.313,0,0,0-.442.442l.313.313-.313.313a.313.313,0,1,0,.442.442l.533-.533a.312.312,0,0,0,0-.442Z" transform="translate(1017.562 229)"/>
+        <path id="Path_75" data-name="Path 75" d="M2.471,6.064a.313.313,0,0,0-.442,0L1.5,6.6a.312.312,0,0,0,0,.442l.533.534a.313.313,0,1,0,.442-.442l-.313-.313.313-.312a.312.312,0,0,0,0-.442Z" transform="translate(1018.396 229)"/>
+      </g>
+    </g>
+    <g id="Group_1117" data-name="Group 1117">
+      <g id="Ellipse_57" data-name="Ellipse 57" transform="translate(976 243)" fill="#fff" stroke="#000" stroke-width="0.8">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.1" fill="none"/>
+      </g>
+      <g id="Ellipse_58" data-name="Ellipse 58" transform="translate(980 243)" fill="#fff" stroke="#000" stroke-width="0.8">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.1" fill="none"/>
+      </g>
+      <g id="Ellipse_59" data-name="Ellipse 59" transform="translate(984 243)" fill="#fff" stroke="#000" stroke-width="0.8">
+        <circle cx="1.5" cy="1.5" r="1.5" stroke="none"/>
+        <circle cx="1.5" cy="1.5" r="1.1" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

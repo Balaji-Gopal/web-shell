@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_520" data-name="Rectangle 520" width="16" height="16" transform="translate(1015 230)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_17" data-name="Mask Group 17" transform="translate(-1015 -230)" clip-path="url(#clip-path)">
+    <g id="export" transform="translate(1013.327 228.327)">
+      <path id="Path_85" data-name="Path 85" d="M2.553,15.148H12.595A1.415,1.415,0,0,0,14,13.738V7.233a.495.495,0,1,0-.989,0v6.505a.42.42,0,0,1-.42.42H2.553a.42.42,0,0,1-.42-.42V3.7a.42.42,0,0,1,.42-.42H9.058a.495.495,0,0,0,0-.989H2.553A1.415,1.415,0,0,0,1.143,3.7V13.738a1.415,1.415,0,0,0,1.41,1.41Z" transform="translate(1.604 1.451)"/>
+      <path id="Path_86" data-name="Path 86" d="M15.266,5.6a.5.5,0,0,0,.495-.495V1.638a.5.5,0,0,0-.495-.495H11.8a.495.495,0,1,0,0,.989h2.271L7,9.2a.5.5,0,1,0,.7.7L14.772,2.83V5.1a.5.5,0,0,0,.495.495Z" transform="translate(0.838 1.604)"/>
+    </g>
+  </g>
+</svg>

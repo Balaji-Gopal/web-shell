@@ -1,0 +1,14 @@
+<svg id="Milestone_Icon" data-name="Milestone Icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16.002" viewBox="0 0 16 16.002">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1351" data-name="Rectangle 1351" width="16" height="16" transform="translate(-5767 3694)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="mission" transform="translate(-3 -3)">
+    <path id="Path_1742" data-name="Path 1742" d="M14.078,22.079H3.615a.615.615,0,0,1-.551-.891L7.988,11.34a.615.615,0,0,1,1.087-.026l5.539,9.848a.615.615,0,0,1-.536.917ZM4.611,20.848h8.415l-4.455-7.92Z" transform="translate(0 -3.076)"/>
+    <path id="Path_1743" data-name="Path 1743" d="M23,24.388H15.615a.615.615,0,1,1,0-1.231h6.261L19.1,18.814l-1.412,2.523a.615.615,0,0,1-1.073-.6l1.914-3.416a.615.615,0,0,1,1.054-.031l3.939,6.155a.615.615,0,0,1-.518.944Z" transform="translate(-4.614 -5.386)"/>
+    <path id="Path_1744" data-name="Path 1744" d="M16.539,7.308H11.615A.615.615,0,0,1,11,6.693V3.615A.615.615,0,0,1,11.615,3h4.924a.615.615,0,0,1,.615.615V6.693A.615.615,0,0,1,16.539,7.308ZM12.231,6.077h3.693V4.231H12.231Z" transform="translate(-3.076)"/>
+    <path id="Path_1745" data-name="Path 1745" d="M11.615,10.693A.615.615,0,0,1,11,10.077V7.615a.615.615,0,0,1,1.231,0v2.462A.615.615,0,0,1,11.615,10.693Z" transform="translate(-3.076 -1.538)"/>
+    <path id="Path_1746" data-name="Path 1746" d="M8.846,21.339a.615.615,0,0,1-.435-.18L7.18,19.928a.615.615,0,1,1,.87-.87l.8.8.8-.8a.615.615,0,0,1,.87,0l.8.8.993-.993a.615.615,0,1,1,.87.87l-1.428,1.428a.615.615,0,0,1-.87,0l-.8-.8-.8.8a.615.615,0,0,1-.435.18Z" transform="translate(-1.538 -6.029)"/>
+  </g>
+</svg>

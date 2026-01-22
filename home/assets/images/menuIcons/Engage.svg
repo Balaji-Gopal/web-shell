@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_4900" data-name="Rectangle 4900" width="20" height="20" transform="translate(122 118)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_837" data-name="Mask Group 837" transform="translate(-122 -118)" clip-path="url(#clip-path)">
+    <g id="users-sharing-feedback" transform="translate(122 118)">
+      <g id="Group_6664" data-name="Group 6664">
+        <g id="Group_6663" data-name="Group 6663">
+          <path id="Path_4220" data-name="Path 4220" d="M10.444,14.334l.851.732-.732.85" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+        </g>
+        <line id="Line_13" data-name="Line 13" x2="2.152" transform="translate(8.785 15.125)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+      </g>
+      <g id="Group_6669" data-name="Group 6669">
+        <g id="Group_6666" data-name="Group 6666">
+          <g id="Group_6665" data-name="Group 6665">
+            <path id="Path_4221" data-name="Path 4221" d="M15.429,6.622l-.128-1.7L17,4.8" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+          </g>
+          <line id="Line_14" data-name="Line 14" x1="2.308" y1="2.308" transform="translate(15.748 5.245)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+        </g>
+        <g id="Group_6668" data-name="Group 6668">
+          <g id="Group_6667" data-name="Group 6667">
+            <path id="Path_4222" data-name="Path 4222" d="M3.768,7.425l-1.7.128-.126-1.7" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+          </g>
+          <line id="Line_15" data-name="Line 15" x1="2.308" y2="2.308" transform="translate(2.391 4.798)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+        </g>
+      </g>
+      <g id="Group_6674" data-name="Group 6674">
+        <g id="Group_6673" data-name="Group 6673">
+          <g id="Group_6672" data-name="Group 6672">
+            <g id="Group_6671" data-name="Group 6671">
+              <g id="Group_6670" data-name="Group 6670">
+                <ellipse id="Ellipse_602" data-name="Ellipse 602" cx="2.222" cy="2.227" rx="2.222" ry="2.227" transform="translate(1.708 11.462)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+                <path id="Path_4223" data-name="Path 4223" d="M7.078,19.219H.781v-.155A3.149,3.149,0,0,1,3.93,15.916h0a3.149,3.149,0,0,1,3.149,3.149v.155Z" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <ellipse id="Ellipse_603" data-name="Ellipse 603" cx="2.222" cy="2.227" rx="2.222" ry="2.227" transform="translate(13.849 11.462)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+      <g id="Group_6679" data-name="Group 6679">
+        <g id="Group_6678" data-name="Group 6678">
+          <g id="Group_6677" data-name="Group 6677">
+            <g id="Group_6676" data-name="Group 6676">
+              <g id="Group_6675" data-name="Group 6675">
+                <ellipse id="Ellipse_604" data-name="Ellipse 604" cx="2.222" cy="2.227" rx="2.222" ry="2.227" transform="translate(7.778 0.781)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+                <path id="Path_4224" data-name="Path 4224" d="M13.149,8.538h-6.3V8.383A3.149,3.149,0,0,1,10,5.234h0a3.149,3.149,0,0,1,3.149,3.149Z" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <path id="Path_4225" data-name="Path 4225" d="M19.219,19.219v-.155a3.149,3.149,0,0,0-3.149-3.149h0a3.149,3.149,0,0,0-3.149,3.149v.155h2.408" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.563"/>
+    </g>
+  </g>
+</svg>

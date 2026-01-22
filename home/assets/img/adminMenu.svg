@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="85" viewBox="0 0 100 85">
+  <defs>
+    <clipPath id="clip-Artboard_1">
+      <rect width="100" height="85"/>
+    </clipPath>
+  </defs>
+  <g id="Artboard_1" data-name="Artboard – 1" clip-path="url(#clip-Artboard_1)">
+    <path id="Path_1" data-name="Path 1" d="M93.59,41.256H6.41C2.869,41.256,0,37.9,0,33.756s2.869-7.5,6.41-7.5H93.59c3.541,0,6.41,3.357,6.41,7.5S97.131,41.256,93.59,41.256Z" transform="translate(0 -26.256)" fill="#3a83ff"/>
+    <path id="Path_2" data-name="Path 2" d="M58.5,238.179H6.5c-3.591,0-6.5-3.357-6.5-7.5s2.909-7.5,6.5-7.5h52c3.591,0,6.5,3.357,6.5,7.5S62.091,238.179,58.5,238.179Z" transform="translate(0 -188.179)" fill="#3a83ff"/>
+    <path id="Path_3" data-name="Path 3" d="M411.9,238.179H400.791a7.522,7.522,0,0,1,0-15H411.9a7.522,7.522,0,0,1,0,15Z" transform="translate(-318.845 -188.179)" fill="#3a83ff" opacity="0.5"/>
+    <path id="Path_4" data-name="Path 4" d="M93.59,435.1H6.41c-3.541,0-6.41-3.357-6.41-7.5s2.869-7.5,6.41-7.5H93.59c3.541,0,6.41,3.357,6.41,7.5S97.131,435.1,93.59,435.1Z" transform="translate(0 -350.102)" fill="#3a83ff"/>
+  </g>
+</svg>

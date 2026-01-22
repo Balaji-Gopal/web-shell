@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="12" height="12" viewBox="0 0 12 12">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1338" data-name="Rectangle 1338" width="12" height="12" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Download" opacity="0.5">
+    <g id="Mask_Group_178" data-name="Mask Group 178" clip-path="url(#clip-path)">
+      <g id="Solid" transform="translate(0 0)">
+        <path id="Path_1705" data-name="Path 1705" d="M14.415,11.353a.621.621,0,0,0,.878,0l2.341-2.341a.621.621,0,1,0-.878-.878L15.475,9.415V2.638a.621.621,0,0,0-1.241,0V9.415L12.952,8.134a.621.621,0,1,0-.878.878Z" transform="translate(-8.854 -2.017)"/>
+        <path id="Path_1706" data-name="Path 1706" d="M13.4,19.5a.621.621,0,0,0-.621.621v4.759H3.259V20.121a.621.621,0,0,0-1.241,0v4.966a1.034,1.034,0,0,0,1.034,1.034h9.931a1.034,1.034,0,0,0,1.034-1.034V20.121A.621.621,0,0,0,13.4,19.5Z" transform="translate(-2.017 -14.121)"/>
+      </g>
+    </g>
+  </g>
+</svg>

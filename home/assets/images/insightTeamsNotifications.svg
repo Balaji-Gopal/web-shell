@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-Custom_Size_1">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="Custom_Size_1" data-name="Custom Size – 1" clip-path="url(#clip-Custom_Size_1)">
+    <g id="Ellipse_1" data-name="Ellipse 1" fill="#40c956" stroke="#707070" stroke-width="1">
+      <circle cx="256" cy="256" r="256" stroke="none"/>
+      <circle cx="256" cy="256" r="255.5" fill="none"/>
+    </g>
+    <g id="idea_1_" data-name="idea (1)" transform="translate(73.019 73.019)" opacity="0.8">
+      <g id="Group_2" data-name="Group 2" transform="translate(86.505 86.496)">
+        <g id="Group_1" data-name="Group 1">
+          <path id="Path_1" data-name="Path 1" d="M194.427,123.691a95.41,95.41,0,0,0-70.4,69.355c-8.465,34.237,1.223,69.134,25.917,93.35,8.734,8.567,13.95,22.3,13.95,36.729v2.3a32.089,32.089,0,0,0,10.722,23.948v18.938a32.2,32.2,0,0,0,32.165,32.165h21.443a32.2,32.2,0,0,0,32.165-32.165V349.376a32.088,32.088,0,0,0,10.722-23.948v-2.346c0-14.212,5.494-28.2,14.7-37.426A95.876,95.876,0,0,0,314,217.5C314,155.971,256.979,109.111,194.427,123.691Zm44.517,244.623a10.734,10.734,0,0,1-10.722,10.722H206.779a10.734,10.734,0,0,1-10.722-10.722V357.593h42.886Zm31.683-97.8c-13.321,13.35-20.961,32.511-20.961,52.573v2.346a10.734,10.734,0,0,1-10.722,10.722H196.058a10.734,10.734,0,0,1-10.722-10.722v-2.3c0-20.37-7.429-39.337-20.38-52.038-19.22-18.849-26.739-46.1-20.114-72.893A73.777,73.777,0,0,1,199.3,144.574c49.085-11.446,93.256,25.2,93.256,72.923A74.568,74.568,0,0,1,270.627,270.509Z" transform="translate(-121.024 -121.012)"/>
+        </g>
+      </g>
+      <g id="Group_4" data-name="Group 4" transform="translate(50.959 50.959)">
+        <g id="Group_3" data-name="Group 3">
+          <path id="Path_2" data-name="Path 2" d="M119.922,104.76,89.6,74.435A10.721,10.721,0,0,0,74.434,89.6l30.326,30.325a10.721,10.721,0,1,0,15.162-15.162Z" transform="translate(-71.294 -71.295)"/>
+        </g>
+      </g>
+      <g id="Group_6" data-name="Group 6" transform="translate(0 172.26)">
+        <g id="Group_5" data-name="Group 5">
+          <path id="Path_3" data-name="Path 3" d="M54.323,241h-43.6a10.722,10.722,0,1,0,0,21.443h43.6a10.722,10.722,0,1,0,0-21.443Z" transform="translate(0 -241)"/>
+        </g>
+      </g>
+      <g id="Group_8" data-name="Group 8" transform="translate(300.918 172.26)">
+        <g id="Group_7" data-name="Group 7">
+          <path id="Path_4" data-name="Path 4" d="M475.323,241h-43.6a10.722,10.722,0,1,0,0,21.443h43.6a10.722,10.722,0,1,0,0-21.443Z" transform="translate(-421 -241)"/>
+        </g>
+      </g>
+      <g id="Group_10" data-name="Group 10" transform="translate(263.235 50.959)">
+        <g id="Group_9" data-name="Group 9">
+          <path id="Path_5" data-name="Path 5" d="M416.908,74.435a10.721,10.721,0,0,0-15.162,0L371.42,104.76a10.721,10.721,0,1,0,15.162,15.162L416.908,89.6A10.721,10.721,0,0,0,416.908,74.435Z" transform="translate(-368.279 -71.295)"/>
+        </g>
+      </g>
+      <g id="Group_12" data-name="Group 12" transform="translate(172.26)">
+        <g id="Group_11" data-name="Group 11">
+          <path id="Path_6" data-name="Path 6" d="M251.722,0A10.722,10.722,0,0,0,241,10.722v43.6a10.722,10.722,0,1,0,21.443,0v-43.6A10.722,10.722,0,0,0,251.722,0Z" transform="translate(-241)"/>
+        </g>
+      </g>
+      <g id="Group_14" data-name="Group 14" transform="translate(130.816 129.373)">
+        <g id="Group_13" data-name="Group 13">
+          <path id="Path_7" data-name="Path 7" d="M235.184,181a58.592,58.592,0,0,0-13.336,1.568c-18.488,4.315-33.964,19.533-38.511,37.868a10.721,10.721,0,1,0,20.812,5.162c2.617-10.549,11.9-19.656,22.582-22.15a37.147,37.147,0,0,1,8.454-1,10.722,10.722,0,0,0,0-21.443Z" transform="translate(-183.018 -181)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

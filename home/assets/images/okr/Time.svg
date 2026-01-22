@@ -1,0 +1,13 @@
+<svg id="Time" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_952" data-name="Rectangle 952" width="16" height="16" transform="translate(450 456)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_106" data-name="Mask Group 106" transform="translate(-450 -456)" clip-path="url(#clip-path)">
+    <g id="time-2" data-name="time" transform="translate(450.137 456.083)">
+      <path id="Path_1447" data-name="Path 1447" d="M18.694,7.712a7.959,7.959,0,0,0-4.2-4.2,7.746,7.746,0,0,0-6.163,0A7.834,7.834,0,0,0,4.2,7.712a7.746,7.746,0,0,0,0,6.163,7.959,7.959,0,0,0,4.2,4.2,7.746,7.746,0,0,0,6.163,0,7.959,7.959,0,0,0,4.2-4.2,8.676,8.676,0,0,0-.066-6.163Zm-7.278,9.507a6.458,6.458,0,1,1,6.425-6.491A6.436,6.436,0,0,1,11.416,17.219Z" transform="translate(-3.565 -2.877)" stroke="#000" stroke-miterlimit="10" stroke-width="0.197"/>
+      <path id="Path_1448" data-name="Path 1448" d="M15.7,11.933V8A.721.721,0,0,0,14.26,8h0V12.26a.744.744,0,0,0,.2.525l2.164,2.164a.7.7,0,0,0,.983-.983h0Z" transform="translate(-7.13 -4.344)" stroke="#000" stroke-miterlimit="10" stroke-width="0.197"/>
+    </g>
+  </g>
+</svg>

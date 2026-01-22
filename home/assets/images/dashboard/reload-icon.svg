@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+  <defs>
+    <clipPath id="clip-Icons_3">
+      <rect width="18" height="18"/>
+    </clipPath>
+  </defs>
+  <g id="Icons_3" data-name="Icons – 3" clip-path="url(#clip-Icons_3)">
+    <g id="Group_1723" data-name="Group 1723" transform="translate(-866.337 -75.274)">
+      <g id="Layer_2" data-name="Layer 2" transform="translate(867.524 76.46)">
+        <g id="invisible_box" data-name="invisible box" transform="translate(1.074 1.109)">
+          <rect id="Rectangle_239" data-name="Rectangle 239" width="13.444" height="13.444" transform="translate(0 0)" fill="none"/>
+        </g>
+        <g id="icons_Q2" data-name="icons Q2" transform="translate(1.391 0.779)">
+          <path id="Path_12" data-name="Path 12" d="M17.451,9.031A7.047,7.047,0,0,1,4.1,12.138a.639.639,0,1,1,1.12-.608A5.7,5.7,0,0,0,10.406,14.8,5.765,5.765,0,1,0,6.114,5.188h1.7a.672.672,0,0,1,.672.544.641.641,0,0,1-.641.737h-3.2A.641.641,0,0,1,4,5.829V2.657a.672.672,0,0,1,.544-.672.641.641,0,0,1,.737.641V4.194a7.047,7.047,0,0,1,12.17,4.837Z" transform="translate(-4 -1.977)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

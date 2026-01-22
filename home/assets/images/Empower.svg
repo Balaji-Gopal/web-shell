@@ -1,0 +1,14 @@
+<svg id="Component_3_6" data-name="Component 3 – 6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2337" data-name="Rectangle 2337" width="20" height="20" transform="translate(24 192)" fill="gray" stroke="gray" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_332" data-name="Mask Group 332" transform="translate(-24 -192)" clip-path="url(#clip-path)">
+    <g id="growth_1_" data-name="growth (1)" transform="translate(24 192)">
+      <circle id="Ellipse_182" data-name="Ellipse 182" cx="1.563" cy="1.563" r="1.563" transform="translate(8.438 13.125)" fill="none" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.172"/>
+      <path id="Path_2419" data-name="Path 2419" d="M13.125,19.414a3.125,3.125,0,1,0-6.25,0" fill="none" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.172"/>
+      <path id="Path_2420" data-name="Path 2420" d="M17.813,19.414s-5-4.727-5-13.477H15L10,.586,5,5.938H7.188c0,8.75-5,13.477-5,13.477Z" fill="none" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.172"/>
+    </g>
+  </g>
+</svg>

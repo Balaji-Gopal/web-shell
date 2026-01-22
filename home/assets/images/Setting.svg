@@ -1,0 +1,21 @@
+<svg id="Component_5_6" data-name="Component 5 – 6" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2343" data-name="Rectangle 2343" width="20" height="20" transform="translate(24 716)" fill="gray" stroke="gray" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="path81" d="M0-20H20V0H0Z" fill="gray"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_335" data-name="Mask Group 335" transform="translate(-24 -716)" clip-path="url(#clip-path)">
+    <g id="g75" transform="translate(24 736)">
+      <g id="g77">
+        <g id="g79" clip-path="url(#clip-path-2)">
+          <g id="g85" transform="translate(10 -13.073)">
+            <path id="path87" d="M0,0A3.073,3.073,0,0,0-3.073,3.073,3.073,3.073,0,0,0,0,6.146,3.073,3.073,0,0,0,3.073,3.073,3.073,3.073,0,0,0,0,0ZM8.625.88l-.832.685a1.953,1.953,0,0,0,0,3.016l.832.685a.781.781,0,0,1,.18.994L7.162,9.105a.781.781,0,0,1-.951.341L5.2,9.068a1.953,1.953,0,0,0-2.612,1.508l-.177,1.063a.781.781,0,0,1-.771.653H-1.643a.781.781,0,0,1-.771-.653l-.177-1.063A1.953,1.953,0,0,0-5.2,9.068l-1.009.378a.781.781,0,0,1-.951-.341L-8.805,6.26a.781.781,0,0,1,.18-.994l.832-.685a1.953,1.953,0,0,0,0-3.016L-8.625.88a.781.781,0,0,1-.18-.994l1.643-2.846A.781.781,0,0,1-6.212-3.3l1.009.378A1.953,1.953,0,0,0-2.591-4.43l.177-1.063a.781.781,0,0,1,.771-.653H1.643a.781.781,0,0,1,.771.653L2.591-4.43A1.953,1.953,0,0,0,5.2-2.922L6.212-3.3a.781.781,0,0,1,.951.341L8.805-.114A.781.781,0,0,1,8.625.88Z" fill="none" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.562"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_526" data-name="Rectangle 526" width="16" height="16" transform="translate(1036 230)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Mask_Group_18" data-name="Mask Group 18" transform="translate(-1036 -230)" clip-path="url(#clip-path)">
+    <path id="filter_2_" data-name="filter (2)" d="M7.072,15.33a.508.508,0,0,1-.508-.508V9.935L1.853,4.754A1.425,1.425,0,0,1,2.907,2.371h10.87a1.425,1.425,0,0,1,1.055,2.383L10.121,9.935v2.854a.508.508,0,0,1-.191.4L7.39,15.218A.508.508,0,0,1,7.072,15.33ZM2.907,3.387a.409.409,0,0,0-.3.684L7.448,9.407a.508.508,0,0,1,.132.333v4.025L9.1,12.535V9.74A.508.508,0,0,1,9.237,9.4L14.08,4.061a.409.409,0,0,0-.3-.673Z" transform="translate(1035.657 229.15)"/>
+  </g>
+</svg>

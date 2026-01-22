@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90" width="90" height="90">
+	<title>MicrosoftTeams-image (4)</title>
+	<defs>
+		<image  width="90" height="90" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAMAAAAPdrEwAAAAAXNSR0IB2cksfwAAAGNQTFRF////4uLij4+Ql5eYiIiJ+fn50tLSMDAzRUVHHR0i8fHxNzc5S0tNKiotz8/PxcXGqKipdnZ3bm5vYmJkaWlqn5+gt7e42tra7u7vXFxeUFBSPDw+Pz9BSUlMsbGyV1dZgYGCHSn8KwAAACF0Uk5TAND///8A/////wD/////////////////EP//////////KkYhigAAAk5JREFUeJzt2WuvojAQBmBQkFkqIHdsp8D//5UHU+4U4oEh2c3yfkPDk9pOL6BhqJi3exPLNujzcKDJH/cMmj2beBd90Rd90Rd90Rf9/9Cu6QevWxjFcZxEVpr5+dZ9X9PFI43eXAhEaINCyHd0D4qV89F3tFuG4CDI5zwSkIkoLXbSdhZ5AhbqEECvSnfQZipxy1XB6Nd0YUmx7AZNw/Nf0vZ92RGyG8Vxz6OluXuLLj2cqcIRVVRbzbH5ZoUxOKwdWqm7f53OEzH5yeKZWJnp2n2p2W7hp2HFUIqXrmWrdAmjvgCEMDO19Vv4dw7ab9bo2hnBzrvcLHxtWa/QOccRXGuG/4to6UDC0BXhPlhPB6yvK+SPnbCWzvpuBqYd+t102deciM0D8pIOBvng0+ScVtefHOoMDW12K4MU/kF5RttxW3US95bcGl23M0XKw22e0UFXdkggT+iim90sIJAntIVEtbGg/baiQbPPHaPtStWd5ETvXQa6m+DHC3pBo2o03ojkgX61jWZkJ8uO7noaSyq5o+2MtWNIJvetjtTiITJq2nkoWVaEZ3hFQ902mmYejul+M9SfKAho0J0KaWiaFU9PU8oTGurTaCQs6hmte2qgockW6iUNCak8pulW6gVNuTTNaEa1cy1pQVsgkwo5dJrepPlptKwoV9Qm+Ql0ppIOD4j8lRGkNA0u8JPxmwOkiOcb729ec+wI+2dpkJ90n0iiPB3fiLmKgjlZmjO0W3ziqodbx1SXFOn3k7/lnepFH6PP+7M7T8ImMSX9A24VfFW17QU7AAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>
